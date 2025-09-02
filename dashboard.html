@@ -7,10 +7,10 @@
 </head>
 <body>
     <h2>Welcome To Dashboard</h2>
-    <p id="welcome"></p>
+    <p id="welcome"></p> 
     <button id="logout">Logout</button>
 
-    <script>
+    <script> //embending js
         const user = JSON.parse(localStorage.getItem("loggedInUser"));
 
         //IF STATEMENT: Condition to make the page(dashboard) private and be only accessible if a user is logged in.
@@ -18,7 +18,8 @@
             //Redirect to login - to go to the login page autometically if cant find user
             window.location.href = "login.html";
         } else{ //if logins are true
-            document.getElementById("welcome").innerText = "Hello " + user.username
+            document.getElementById("welcome").innerText = "Hello " + user.username  //using innertext as a setter   getElementbyID is a getter  
+            // //we are telling the innertext to send info to. function fetches user from local storage
         }
 
         document.getElementById("logout").addEventListener("click", function() {
